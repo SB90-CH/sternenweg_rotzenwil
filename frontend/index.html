@@ -44,6 +44,7 @@
                 <li><a href="#karte">Karte</a></li>
                 <li><a href="parkplaetze.html">Parkplätze</a></li>
                 <li><a href="impressionen.html">Impressionen</a></li>
+                <li><a href="neuigkeiten.html">Neuigkeiten</a></li>
                 <li><a href="faq.html">FAQ</a></li>
             </ul>
 
@@ -205,5 +206,24 @@
         <div class="consent-inner"><div><strong>Freiwillige Besucherstatistik</strong><p>Mit deiner Zustimmung verwenden wir Google Analytics, um zu verstehen, wie unsere Website genutzt wird. Ohne Zustimmung bleibt das Tracking ausgeschaltet. <a href="datenschutz.html">Mehr zum Datenschutz</a>.</p></div><div class="consent-actions"><button type="button" id="analytics-decline">Ablehnen</button><button type="button" id="analytics-accept">Akzeptieren</button></div></div>
     </div>
     <script src="js/analytics-consent.js"></script>
+    <dialog id="sternenkaffee-popup" class="sternenkaffee-popup" aria-labelledby="sternenkaffee-title">
+        <div class="sternenkaffee-popup-header"><strong id="sternenkaffee-title">Sternenkaffee</strong><form method="dialog"><button autofocus>Schliessen ×</button></form></div>
+        <img id="sternenkaffee-image" alt="Ankündigung zum Sternenkaffee am Sternenweg Rotzenwil">
+    </dialog>
+    <script>
+        (function () {
+            const end = Date.parse("2026-12-20T00:00:00+01:00");
+            const popup = document.getElementById("sternenkaffee-popup");
+            if (Date.now() >= end || typeof popup.showModal !== "function") return;
+            const image = document.getElementById("sternenkaffee-image");
+            image.addEventListener("load", function () {
+                if (Date.now() < end) {
+                    popup.showModal();
+                    setTimeout(function () { if (popup.open) popup.close(); }, Math.max(0, end - Date.now()));
+                }
+            }, { once: true });
+            image.src = "images/banner-sternenkaffee.jpg";
+        })();
+    </script>
 </body>
 </html>
