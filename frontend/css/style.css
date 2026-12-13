@@ -701,3 +701,12 @@ footer a, .footer-settings { color: #fff; }
 .consent-actions button { cursor: pointer; border-radius: 8px; padding: 12px 20px; font: inherit; font-weight: bold; border: 1px solid #0b1f33; background: #fff; color: #0b1f33; }
 #analytics-accept { background: #0b1f33; color: #fff; }
 @media (max-width: 700px) { .consent-inner { flex-direction: column; align-items: stretch; } .consent-actions button { flex: 1; } }
+
+/* Sternenkaffee und Neuigkeiten */
+.news-item { max-width: 850px; margin: 0 auto; text-align: center; }
+.news-banner { display: block; max-width: 100%; height: auto; margin: 20px auto 0; }
+.sternenkaffee-popup { border: 0; padding: 0; border-radius: 12px; width: min(92vw, 760px); max-height: 90vh; overflow: auto; background: #fff; color: #0b1f33; box-shadow: 0 12px 50px #0006; }
+.sternenkaffee-popup::backdrop { background: rgba(0,0,0,.75); }
+.sternenkaffee-popup img { display: block; width: 100%; height: auto; max-height: 74vh; object-fit: contain; }
+.sternenkaffee-popup-header { display: flex; align-items: center; justify-content: space-between; padding: 8px 14px; gap: 12px; }
+.sternenkaffee-popup-header button { background: #0b1f33; color: white; border: 0; border-radius: 6px; padding: 8px 14px; cursor: pointer; font: inherit; }
