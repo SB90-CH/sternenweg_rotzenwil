@@ -713,3 +713,9 @@ footer a, .footer-settings { color: #fff; }
 
 /* Pop-up unabhängig vom globalen CSS mittig im Bildschirm platzieren. */
 .sternenkaffee-popup { position: fixed; inset: 0; margin: auto; }
+
+/* Pop-up an die tatsächliche Bildgrösse anpassen, ohne weisse Seitenflächen. */
+.sternenkaffee-popup { width: max-content; max-width: min(92vw, 760px); height: fit-content; }
+.sternenkaffee-popup img { width: auto; max-width: 100%; max-height: 78vh; height: auto; margin: 0 auto; }
+.sternenkaffee-popup-header { padding: 4px 8px; }
+.sternenkaffee-popup-header button { padding: 5px 10px; }
